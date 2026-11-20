@@ -10,6 +10,7 @@
 <ul>
 <li>Capitain's Logbook</li>
 <li>Galeria dos Pastores</li>
+<li>Confidential Notes</li>
 </ul>
 
 <p>Aplicativos de autoria de Eduardo Chagas Pacheco</p>
